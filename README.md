@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C3157,100:415A77&height=200&section=header&text=Hello,%20World!&fontSize=45&fontColor=EAF2FF&fontAlignY=38&desc=I'm%20Rima%20☁️&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C3157,100:415A77&height=200&section=header&text=Hello,%20World!&fontSize=45&fontColor=EAF2FF&fontAlignY=38&desc=I'm%20Asal%20☁️&descAlignY=60&descSize=18" width="100%" />
 
 ### 19 y/o · Computer Engineering Student
 
