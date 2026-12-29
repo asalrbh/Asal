@@ -1,5 +1,5 @@
 
-<!-- 🌙 RIMA'S GITHUB PROFILE -->
+<!-- 🌙 Asal'S GITHUB PROFILE -->
 
 <div align="center">
 
